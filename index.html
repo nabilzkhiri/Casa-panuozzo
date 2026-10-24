@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La carte — Casa Panuozzo</title>
+<meta name="description" content="La carte de Casa Panuozzo — panuozzi et pinse, 12 rue des Martyrs de Vingré, Saint-Étienne.">
+<meta name="theme-color" content="#20271E">
+<link rel="icon" href="icone.png" sizes="180x180">
+<link rel="apple-touch-icon" href="icone.png">
+<meta property="og:title" content="La carte — Casa Panuozzo">
+<meta property="og:description" content="Panuozzi et pinse — Saint-Étienne.">
+<meta property="og:image" content="pages/1.webp">
+<meta property="og:type" content="website">
+<style>
+  :root{ --vert:#20271E; --or:#D6A241; --sable:#C2AB83; }
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html{ background:var(--vert); }
+  body{
+    background:var(--vert); color:var(--sable);
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding-top:env(safe-area-inset-top, 0px);
+    padding-bottom:env(safe-area-inset-bottom, 0px);
+  }
+  main{
+    max-width:720px; margin:0 auto;
+    padding-left:max(10px, env(safe-area-inset-left, 0px));
+    padding-right:max(10px, env(safe-area-inset-right, 0px));
+    padding-block:10px 0;
+    display:flex; flex-direction:column; gap:10px;
+  }
+  main a.page{ display:block; line-height:0; }
+  main img{
+    display:block; width:100%; height:auto; max-width:100%;
+    border-radius:3px; box-shadow:0 8px 22px rgba(0,0,0,.45);
+  }
+  footer{
+    text-align:center;
+    padding-left:max(16px, env(safe-area-inset-left, 0px));
+    padding-right:max(16px, env(safe-area-inset-right, 0px));
+    padding-block:26px 34px;
+  }
+  footer a{
+    display:inline-block; text-decoration:none;
+    font-size:12px; font-weight:700; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--or); border:1px solid rgba(214,162,65,.5); border-radius:40px;
+    padding:12px 24px;
+  }
+  footer a:focus-visible{ outline:2px solid var(--sable); outline-offset:3px; }
+  footer p{ margin-top:16px; font-size:12px; letter-spacing:.04em; opacity:.75; }
+</style>
+</head>
+<body>
+
+<main>
+  <a class="page" href="pages/1.webp"><img src="pages/1.webp" width="1241" height="1850" alt="Casa Panuozzo — composez votre panuozzo" fetchpriority="high"></a>
+  <a class="page" href="pages/2.webp"><img src="pages/2.webp" width="1241" height="1846" alt="Casa Panuozzo — les pinse classiques" loading="lazy"></a>
+  <a class="page" href="pages/3.webp"><img src="pages/3.webp" width="1241" height="1846" alt="Casa Panuozzo — les pinse signatures" loading="lazy"></a>
+  <a class="page" href="pages/4.webp"><img src="pages/4.webp" width="1241" height="1849" alt="Casa Panuozzo — salades, dessert et boissons" loading="lazy"></a>
+</main>
+
+<footer>
+  <a href="carte-casa-panuozzo.pdf" download>Télécharger la carte en PDF</a>
+  <p>Casa Panuozzo &middot; 12 rue des Martyrs de Vingré &middot; 42000 Saint-Étienne</p>
+</footer>
+
+</body>
+</html>
